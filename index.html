@@ -3,815 +3,434 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Yassin Tlidi — E-commerce Copywriter</title>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<title>Yassin Tlidi — Men's Supplement Copywriter</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0C0B09;
+  --surface:#100F0D;
+  --card:#151411;
+  --card2:#1A1916;
+  --b1:#1E1D1A;
+  --b2:#272521;
+  --text:#B8B8B0;
+  --muted:#808070;
+  --subtle:#2A2820;
+  --white:#F0EEE8;
+  --gold:#C9A96E;
+  --gold-a:rgba(201,169,110,0.07);
+  --gold-b:rgba(201,169,110,0.14);
+  --max:1040px;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
 
-:root {
-  --ink: #0A0A0A;
-  --white: #FFFFFF;
-  --sand: #FAF8F5;
-  --ember: #FF5C2B;
-  --ember-dim: rgba(255,92,43,0.10);
-  --ember-glow: rgba(255,92,43,0.18);
-  --mist: #F2F1EE;
-  --ghost: #C8C5C0;
-  --caption: #888480;
-  --rule: #E6E3DE;
-  --before-bg: #EDECEA;
-  --before-text: #AAA7A2;
-  --hero-grad: linear-gradient(145deg, #0D0C0B 0%, #161310 55%, #1A120D 100%);
-}
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;background:rgba(12,11,9,0.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--b1)}
+.logo{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:var(--white)}.logo span{color:var(--gold)}
+.nav-r{display:flex;align-items:center;gap:32px}
+.nav-r a{color:var(--muted);text-decoration:none;font-size:13px;font-weight:500;transition:color .2s}.nav-r a:hover{color:var(--white)}
+.nav-cta{color:var(--gold)!important;border:1px solid rgba(201,169,110,.35)!important;padding:8px 18px!important;border-radius:4px!important;font-size:12px!important;font-weight:600!important;letter-spacing:.6px!important;text-transform:uppercase!important;transition:background .2s,border-color .2s!important}
+.nav-cta:hover{background:var(--gold-a)!important;border-color:var(--gold)!important}
 
-html { scroll-behavior: smooth; }
+/* HERO */
+.hero{max-width:1200px;margin:0 auto;padding:140px 48px 100px}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:11px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-bottom:32px}
+.eyebrow::before{content:'';width:22px;height:1px;background:var(--gold)}
+h1{font-family:'Playfair Display',serif;font-size:clamp(36px,3.8vw,58px);font-weight:900;color:var(--white);line-height:1.07;letter-spacing:-.6px;margin-bottom:22px}
+h1 em{font-style:italic;color:var(--gold)}
+.hero-p{font-size:15px;color:var(--muted);line-height:1.85;font-weight:300;margin-bottom:36px}
+.hero-p strong{color:var(--text);font-weight:500}
+.hero-btns{display:flex;align-items:center;gap:24px}
+.btn-g{display:inline-flex;align-items:center;gap:7px;background:var(--gold);color:#080808;font-size:12px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:13px 26px;border-radius:4px;text-decoration:none;transition:opacity .2s,transform .2s}
+.btn-g:hover{opacity:.86;transform:translateY(-1px)}
+.btn-t{font-size:13px;color:var(--muted);text-decoration:none;transition:color .2s}.btn-t:hover{color:var(--text)}
+/* HERO CARD */
+.hero-card{background:var(--card);border:1px solid var(--b1);border-radius:12px;overflow:hidden;box-shadow:0 24px 64px rgba(0,0,0,.5)}
+.hc-top{padding:16px 20px;border-bottom:1px solid var(--b1);display:flex;align-items:center;gap:8px}
+.hc-dot{width:7px;height:7px;border-radius:50%;background:var(--gold);opacity:.7}
+.hc-brand{font-size:12px;font-weight:600;color:var(--white)}
+.hc-type{font-size:11px;color:var(--muted);margin-left:auto}
+.hc-body{padding:18px}
+.hc-label{font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}
+.hc-label.o{color:var(--muted)}.hc-label.n{color:var(--gold)}
+.hc-text{font-size:12px;line-height:1.8;color:var(--text);font-weight:300;padding:14px 16px;border-radius:6px;margin-bottom:10px}
+.hc-text.orig{background:rgba(255,255,255,.02);border:1px solid var(--b2)}
+.hc-text.new{background:var(--gold-a);border:1px solid rgba(201,169,110,.16)}
+.hc-text b{display:block;color:var(--white);font-size:11px;font-weight:600;margin:6px 0 2px}
+.hc-text b:first-child{margin-top:0}
+.hc-footer{padding:12px 20px;border-top:1px solid var(--b1);display:flex;align-items:center;justify-content:space-between}
+.hc-badge{font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--gold);background:var(--gold-a);border:1px solid rgba(201,169,110,.2);padding:5px 10px;border-radius:100px}
+.hc-more{font-size:11px;color:var(--muted)}
+.stats{margin-top:64px;padding-top:40px;border-top:1px solid var(--b1);display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.stat{padding-right:32px;border-right:1px solid var(--b1)}.stat:last-child{border-right:none;padding-right:0;padding-left:32px}.stat:nth-child(2),.stat:nth-child(3){padding-left:32px}
+.sn{font-family:'Playfair Display',serif;font-size:36px;font-weight:900;color:var(--white);line-height:1;letter-spacing:-1px}
+.sn sup{font-size:18px;color:var(--gold);vertical-align:super}
+.sl{margin-top:5px;font-size:12px;color:var(--muted);font-weight:400}
 
-body {
-  font-family: 'DM Sans', sans-serif;
-  background: var(--white);
-  color: var(--ink);
-  -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
-}
+/* NICHE */
+.niche-wrap{border-top:1px solid var(--b1);border-bottom:1px solid var(--b1);background:var(--surface)}
+.niche{max-width:var(--max);margin:0 auto;padding:96px 48px;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.nh2{font-family:'Playfair Display',serif;font-size:clamp(26px,2.8vw,38px);font-weight:900;color:var(--white);line-height:1.15;letter-spacing:-.3px;margin-bottom:24px}
+.nh2 em{font-style:italic;color:var(--gold)}
+.np{font-size:14px;color:var(--muted);line-height:2;font-weight:300}
+.np br{display:block;content:'';margin-bottom:14px}
+.pills{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pill{display:flex;flex-direction:column;gap:6px;padding:20px 20px;background:var(--card);border:1px solid var(--b1);border-left:2px solid var(--gold);border-radius:8px;font-size:13px;font-weight:600;color:var(--white);letter-spacing:-.1px;transition:border-color .25s,background .25s;line-height:1.3}
+.pill:last-child{grid-column:span 2}
+.pill:hover{border-color:rgba(201,169,110,.4);background:var(--card2)}
+.pill-sub{font-size:11px;font-weight:400;color:var(--muted);letter-spacing:.2px}
 
-/* ─── SCROLLBAR ─── */
-::-webkit-scrollbar { width: 6px; }
-::-webkit-scrollbar-track { background: var(--sand); }
-::-webkit-scrollbar-thumb { background: var(--ember); border-radius: 3px; }
+/* WORK */
+.work{max-width:var(--max);margin:0 auto;padding:96px 48px}
+.sec-label{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.sec-label::before{content:'';width:18px;height:1px;background:var(--gold)}
+.sec-h{font-family:'Playfair Display',serif;font-size:clamp(24px,2.8vw,38px);font-weight:900;color:var(--white);line-height:1.12;letter-spacing:-.3px;margin-bottom:10px}
+.sec-s{font-size:14px;color:var(--muted);font-weight:300;max-width:400px;line-height:1.8;margin-bottom:48px}
 
-/* ─── NAV ─── */
-nav {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 300;
-  display: flex; justify-content: space-between; align-items: center;
-  padding: 0 52px;
-  height: 64px;
-  background: rgba(10,10,10,0.92);
-  backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(255,255,255,0.06);
-  transition: all 0.3s;
-}
-.nav-logo {
-  font-size: 14px; font-weight: 600; letter-spacing: 0.04em;
-  color: rgba(255,255,255,0.9); text-decoration: none;
-}
-.nav-logo span { color: var(--ember); }
-.nav-links { display: flex; align-items: center; gap: 32px; }
-.nav-link {
-  font-size: 13px; font-weight: 400; letter-spacing: 0.02em;
-  color: rgba(255,255,255,0.45); text-decoration: none;
-  transition: color 0.2s;
-}
-.nav-link:hover { color: rgba(255,255,255,0.85); }
-.nav-cta {
-  background: var(--ember);
-  color: var(--white);
-  padding: 8px 20px;
-  border-radius: 3px;
-  font-size: 13px; font-weight: 600;
-  text-decoration: none;
-  letter-spacing: 0.02em;
-  transition: transform 0.15s, box-shadow 0.15s;
-  box-shadow: 0 0 0 0 var(--ember-glow);
-}
-.nav-cta:hover {
-  transform: translateY(-1px);
-  box-shadow: 0 4px 24px var(--ember-glow);
-}
+/* ACCORDION */
+.acc{border:1px solid var(--b1);border-radius:10px;overflow:hidden}
+.acc-item{border-bottom:1px solid var(--b1);background:var(--card);transition:background .2s}
+.acc-item:last-child{border-bottom:none}
+.acc-item:hover{background:var(--card2)}
+.acc-head{display:flex;justify-content:space-between;align-items:center;padding:20px 26px;cursor:pointer;gap:20px}
+.acc-left{display:flex;align-items:center;gap:12px}
+.acc-dot{width:7px;height:7px;border-radius:50%;background:var(--gold);opacity:.65;flex-shrink:0}
+.acc-title{font-size:14px;font-weight:600;color:var(--white);letter-spacing:-.1px}
+.acc-sub{font-size:11px;color:var(--muted);margin-top:2px;font-weight:400}
+.acc-tog{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:5px;flex-shrink:0;transition:color .2s}
+.acc-item:hover .acc-tog{color:var(--gold)}
+.tog-s{font-size:18px;line-height:1;color:var(--subtle);transition:transform .3s,color .2s;display:inline-block}
+.acc-item.open .tog-s{transform:rotate(45deg);color:var(--gold)}
+.acc-body{display:none;padding:0 26px 26px}
+.acc-item.open .acc-body{display:block}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cb{padding:20px 22px;border-radius:6px}
+.cb.o{background:rgba(255,255,255,.02);border:1px solid var(--b2)}
+.cb.n{background:var(--gold-a);border:1px solid rgba(201,169,110,.16)}
+.cb-l{font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:12px}
+.cb-l.lo{color:var(--muted)}.cb-l.lg{color:var(--gold)}
+.cb-t{font-size:13px;line-height:1.85;color:var(--text);font-weight:300}
+.cb-t b{display:block;color:var(--white);font-weight:600;font-size:12px;margin:9px 0 3px}
+.cb-t b:first-child{margin-top:0}
 
-/* ─── HERO ─── */
-.hero {
-  background: var(--hero-grad);
-  padding: 148px 52px 112px;
-  position: relative;
-  overflow: hidden;
-  min-height: 92vh;
-  display: flex; align-items: center;
-}
+/* BRANDS */
+.brands-w{border-top:1px solid var(--b1);border-bottom:1px solid var(--b1);background:var(--surface);padding:44px 48px}
+.brands-l{text-align:center;font-size:10px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--subtle);margin-bottom:24px}
+.brands-r{display:flex;justify-content:center;align-items:center;gap:44px;flex-wrap:wrap}
+.br{font-family:'Playfair Display',serif;font-size:14px;font-weight:700;color:var(--subtle);transition:color .2s;cursor:default}
+.br:hover{color:var(--muted)}
 
-/* ambient ember orb */
-.hero::before {
-  content: '';
-  position: absolute;
-  top: -120px; right: -80px;
-  width: 600px; height: 600px;
-  background: radial-gradient(circle, rgba(255,92,43,0.12) 0%, transparent 65%);
-  pointer-events: none;
-}
-.hero::after {
-  content: '';
-  position: absolute;
-  bottom: -80px; left: 10%;
-  width: 400px; height: 400px;
-  background: radial-gradient(circle, rgba(255,92,43,0.06) 0%, transparent 65%);
-  pointer-events: none;
-}
+/* PROCESS */
+.proc-w{background:var(--surface);border-bottom:1px solid var(--b1)}
+.proc{max-width:var(--max);margin:0 auto;padding:96px 48px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);margin-top:48px;gap:16px}
+.step{padding:36px 32px;background:var(--card);border:1px solid var(--b1);border-radius:10px;position:relative;overflow:hidden;transition:border-color .3s,background .3s}
+.step::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(to right,var(--gold),rgba(201,169,110,.2));transform:scaleX(0);transform-origin:left;transition:transform .4s ease}
+.step::after{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:radial-gradient(ellipse at top left,rgba(201,169,110,.04) 0%,transparent 60%);opacity:0;transition:opacity .3s}
+.step:hover{border-color:rgba(201,169,110,.25);background:var(--card2)}
+.step:hover::before{transform:scaleX(1)}
+.step:hover::after{opacity:1}
+.step-n{font-family:'Playfair Display',serif;font-size:13px;font-weight:600;color:var(--gold);letter-spacing:2px;text-transform:uppercase;margin-bottom:20px;opacity:.7}
+.step-t{font-size:15px;font-weight:600;color:var(--white);margin-bottom:10px;letter-spacing:-.2px;line-height:1.3}
+.step-d{font-size:13px;color:var(--muted);line-height:1.85;font-weight:300}
+.step-icon{width:36px;height:36px;border:1px solid rgba(201,169,110,.2);border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;background:var(--gold-a);transition:border-color .3s}
+.step:hover .step-icon{border-color:rgba(201,169,110,.4)}
+.step-icon svg{width:16px;height:16px;color:var(--gold)}
 
-.hero-inner { max-width: 900px; position: relative; z-index: 1; }
+/* CTA */
+.cta{max-width:var(--max);margin:0 auto;padding:112px 48px;text-align:center}
+.cta-pill{display:inline-block;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);border:1px solid rgba(201,169,110,.28);padding:7px 16px;border-radius:100px;margin-bottom:28px}
+.cta h2{font-family:'Playfair Display',serif;font-size:clamp(30px,3.8vw,52px);font-weight:900;color:var(--white);line-height:1.1;letter-spacing:-.8px;margin-bottom:16px}
+.cta h2 em{font-style:italic;color:var(--gold)}
+.cta p{font-size:15px;color:var(--muted);max-width:400px;margin:0 auto 32px;line-height:1.8;font-weight:300}
 
-.hero-badge {
-  display: inline-flex; align-items: center; gap: 8px;
-  background: rgba(255,92,43,0.1);
-  border: 1px solid rgba(255,92,43,0.22);
-  padding: 6px 14px; border-radius: 100px;
-  margin-bottom: 40px;
-}
-.badge-dot {
-  width: 7px; height: 7px;
-  background: var(--ember);
-  border-radius: 50%;
-  box-shadow: 0 0 6px var(--ember);
-  animation: breathe 2.4s ease-in-out infinite;
-}
-@keyframes breathe {
-  0%,100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.5; transform: scale(0.85); }
-}
-.badge-text {
-  font-size: 11px; font-weight: 600; letter-spacing: 0.1em;
-  text-transform: uppercase; color: var(--ember);
-}
+/* FOOTER */
+footer{border-top:1px solid var(--b1);padding:26px 48px;display:flex;justify-content:space-between;align-items:center}
+.fn{font-family:'Playfair Display',serif;font-size:14px;font-weight:700;color:var(--muted)}.fn span{color:var(--gold)}
+.fc{font-size:12px;color:var(--subtle)}
 
-.hero-h1 {
-  font-family: 'DM Serif Display', serif;
-  font-size: clamp(46px, 7vw, 92px);
-  color: var(--white);
-  line-height: 1.03;
-  letter-spacing: -0.03em;
-  margin-bottom: 30px;
+/* RESPONSIVE */
+@media(max-width:780px){
+  nav{padding:0 20px}
+  .nav-r a:not(.nav-cta){display:none}
+  .hero{padding:100px 20px 72px}
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .stats{grid-template-columns:repeat(2,1fr);gap:24px}
+  .stat{border-right:none!important;padding:0!important}
+  .niche{grid-template-columns:1fr;padding:60px 20px;gap:40px}
+  .pills{grid-template-columns:1fr}
+  .pill:last-child{grid-column:span 1}
+  .work{padding:64px 20px}
+  .cmp{grid-template-columns:1fr}
+  .proc{padding:64px 20px}
+  .steps{grid-template-columns:1fr;gap:10px}
+  .step{border-right:none}
+  .brands-w{padding:36px 20px}
+  .cta{padding:80px 20px}
+  footer{padding:20px;flex-direction:column;gap:6px;text-align:center}
 }
-.hero-h1 .em {
-  color: var(--ember);
-  font-style: italic;
-}
-.hero-h1 .dim { color: rgba(255,255,255,0.35); }
-
-.hero-p {
-  font-size: 18px; font-weight: 300;
-  color: rgba(255,255,255,0.48);
-  max-width: 520px; line-height: 1.72;
-  margin-bottom: 52px;
-}
-
-.hero-btns { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
-
-.btn-fire {
-  background: var(--ember);
-  color: var(--white);
-  padding: 15px 34px; border-radius: 3px;
-  font-size: 15px; font-weight: 600;
-  text-decoration: none; letter-spacing: 0.01em;
-  transition: transform 0.15s, box-shadow 0.2s;
-  box-shadow: 0 2px 20px rgba(255,92,43,0.25);
-}
-.btn-fire:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 32px rgba(255,92,43,0.40);
-}
-
-.btn-outline {
-  color: rgba(255,255,255,0.6);
-  font-size: 15px; font-weight: 400;
-  text-decoration: none;
-  border-bottom: 1px solid rgba(255,255,255,0.18);
-  padding-bottom: 2px;
-  transition: color 0.2s, border-color 0.2s;
-}
-.btn-outline:hover { color: var(--white); border-color: rgba(255,255,255,0.5); }
-
-/* scroll hint */
-.scroll-hint {
-  position: absolute; bottom: 40px; left: 52px;
-  display: flex; align-items: center; gap: 10px;
-  color: rgba(255,255,255,0.25); font-size: 11px;
-  font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase;
-}
-.scroll-line {
-  width: 32px; height: 1px;
-  background: linear-gradient(90deg, var(--ember), transparent);
-}
-
-/* ─── OFFER RIBBON ─── */
-.ribbon {
-  background: linear-gradient(90deg, #FF4A18 0%, #FF6B35 50%, #FF4A18 100%);
-  background-size: 200% 100%;
-  animation: shimmer 4s ease infinite;
-  padding: 14px 52px;
-  text-align: center;
-}
-@keyframes shimmer {
-  0%,100% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-}
-.ribbon p {
-  font-size: 14px; font-weight: 500; color: var(--white);
-  letter-spacing: 0.01em;
-}
-.ribbon strong { font-weight: 700; }
-.ribbon a {
-  color: var(--white); font-weight: 700;
-  text-decoration: underline; text-underline-offset: 3px;
-}
-
-/* ─── STATS ─── */
-.stats {
-  background: var(--ink);
-  padding: 48px 52px;
-  display: flex; justify-content: center;
-}
-.stats-grid {
-  max-width: 900px; width: 100%;
-  display: grid; grid-template-columns: repeat(4,1fr);
-  gap: 0;
-}
-.stat {
-  padding: 0 32px;
-  border-right: 1px solid rgba(255,255,255,0.08);
-  transition: background 0.2s;
-}
-.stat:first-child { padding-left: 0; }
-.stat:last-child { border-right: none; }
-.stat:hover { background: rgba(255,255,255,0.02); }
-.stat-n {
-  font-family: 'DM Serif Display', serif;
-  font-size: 48px; line-height: 1;
-  color: var(--white); margin-bottom: 6px;
-}
-.stat-n sup { font-size: 24px; color: var(--ember); vertical-align: super; }
-.stat-l { font-size: 13px; color: rgba(255,255,255,0.35); font-weight: 300; }
-
-/* ─── SECTION CHROME ─── */
-.sec { padding: 96px 52px; }
-.sec-inner { max-width: 960px; margin: 0 auto; }
-
-.eyebrow {
-  font-size: 11px; font-weight: 700; letter-spacing: 0.14em;
-  text-transform: uppercase; color: var(--ember);
-  display: flex; align-items: center; gap: 10px;
-  margin-bottom: 18px;
-}
-.eyebrow::before {
-  content: '';
-  display: block; width: 24px; height: 2px;
-  background: var(--ember);
-}
-
-.sec-h2 {
-  font-family: 'DM Serif Display', serif;
-  font-size: clamp(30px, 4vw, 50px);
-  line-height: 1.12; letter-spacing: -0.02em;
-  margin-bottom: 16px;
-}
-.sec-sub {
-  font-size: 16px; color: var(--caption);
-  max-width: 480px; line-height: 1.7; font-weight: 300;
-  margin-bottom: 52px;
-}
-
-/* ─── SERVICES ─── */
-.services-bg { background: var(--sand); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
-
-.services-row {
-  display: grid; grid-template-columns: repeat(3,1fr);
-  border: 1px solid var(--rule);
-  gap: 0;
-}
-.svc {
-  padding: 40px 36px;
-  border-right: 1px solid var(--rule);
-  background: var(--white);
-  transition: background 0.25s;
-  position: relative;
-  overflow: hidden;
-}
-.svc:last-child { border-right: none; }
-.svc::after {
-  content: '';
-  position: absolute; bottom: 0; left: 0; right: 0;
-  height: 3px;
-  background: var(--ember);
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 0.3s ease;
-}
-.svc:hover::after { transform: scaleX(1); }
-.svc:hover { background: var(--sand); }
-.svc-icon { font-size: 28px; margin-bottom: 22px; }
-.svc-name { font-size: 17px; font-weight: 700; margin-bottom: 10px; }
-.svc-desc { font-size: 14px; color: var(--caption); line-height: 1.65; }
-
-/* ─── PORTFOLIO ─── */
-.port-bg { background: var(--mist); border-top: 1px solid var(--rule); }
-
-.sample {
-  background: var(--white);
-  border: 1px solid var(--rule);
-  margin-bottom: 20px;
-  overflow: hidden;
-  transition: box-shadow 0.25s, transform 0.25s;
-}
-.sample:hover {
-  box-shadow: 0 8px 40px rgba(0,0,0,0.07);
-  transform: translateY(-2px);
-}
-.sample-head {
-  padding: 16px 28px;
-  border-bottom: 1px solid var(--rule);
-  display: flex; justify-content: space-between; align-items: center;
-  background: var(--white);
-}
-.s-brand { font-size: 13px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink); }
-.s-pill {
-  font-size: 10px; font-weight: 800; letter-spacing: 0.12em;
-  text-transform: uppercase; color: var(--ember);
-  background: var(--ember-dim); padding: 4px 10px; border-radius: 2px;
-}
-
-.sample-cols { display: grid; grid-template-columns: 5fr 7fr; }
-
-.col-b {
-  padding: 32px 28px;
-  background: var(--before-bg);
-  border-right: 1px solid var(--rule);
-  position: relative;
-}
-.col-a { padding: 32px 28px; background: var(--white); }
-
-.col-label {
-  font-size: 10px; font-weight: 800; letter-spacing: 0.14em;
-  text-transform: uppercase; margin-bottom: 16px;
-  display: flex; align-items: center; gap: 8px;
-}
-.col-label::before { content:''; display:block; width:18px; height:2px; }
-.label-b { color: var(--before-text); }
-.label-b::before { background: var(--before-text); }
-.label-a { color: var(--ember); }
-.label-a::before { background: var(--ember); }
-
-.txt-b {
-  font-size: 13px; color: var(--before-text);
-  line-height: 1.72; font-style: italic;
-  position: relative;
-}
-
-.txt-a { font-size: 14px; color: var(--ink); line-height: 1.82; }
-.txt-a p { margin-bottom: 11px; }
-.txt-a p:last-child { margin-bottom: 0; font-style: italic; color: var(--caption); }
-
-/* ─── PROCESS ─── */
-.proc-grid {
-  display: grid; grid-template-columns: repeat(2,1fr);
-  gap: 48px 64px;
-  margin-top: 52px;
-}
-.proc-item { display: flex; gap: 22px; align-items: flex-start; }
-.proc-n {
-  font-family: 'DM Serif Display', serif;
-  font-size: 44px; color: var(--ember);
-  line-height: 1; flex-shrink: 0;
-  opacity: 0.85;
-}
-.proc-title { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
-.proc-desc { font-size: 14px; color: var(--caption); line-height: 1.65; }
-
-/* ─── ABOUT ─── */
-.about-bg {
-  background: linear-gradient(160deg, #0D0C0B 0%, #160F09 100%);
-  position: relative; overflow: hidden;
-}
-.about-bg::before {
-  content: '';
-  position: absolute; top: -200px; right: -100px;
-  width: 700px; height: 700px;
-  background: radial-gradient(circle, rgba(255,92,43,0.08) 0%, transparent 60%);
-  pointer-events: none;
-}
-.about-grid {
-  display: grid; grid-template-columns: 1fr 1fr;
-  gap: 80px; align-items: center;
-  position: relative; z-index: 1;
-}
-.about-h2 {
-  font-family: 'DM Serif Display', serif;
-  font-size: clamp(32px, 4vw, 50px);
-  color: var(--white); line-height: 1.12;
-  letter-spacing: -0.02em; margin-bottom: 24px;
-}
-.about-h2 em { color: var(--ember); font-style: italic; }
-.about-p {
-  font-size: 15px; color: rgba(255,255,255,0.42);
-  line-height: 1.75; font-weight: 300; margin-bottom: 14px;
-}
-.about-list { list-style: none; display: flex; flex-direction: column; gap: 18px; }
-.about-list li {
-  display: flex; gap: 14px; align-items: flex-start;
-  font-size: 14px; color: rgba(255,255,255,0.65); line-height: 1.6;
-  padding: 16px 20px;
-  background: rgba(255,255,255,0.03);
-  border: 1px solid rgba(255,255,255,0.06);
-  border-radius: 2px;
-  transition: background 0.2s, border-color 0.2s;
-}
-.about-list li:hover {
-  background: rgba(255,92,43,0.06);
-  border-color: rgba(255,92,43,0.15);
-}
-.arrow { color: var(--ember); font-weight: 700; flex-shrink: 0; font-size: 16px; }
-
-/* ─── CTA ─── */
-.cta-bg { background: var(--sand); border-top: 1px solid var(--rule); }
-
-.cta-box {
-  max-width: 660px; margin: 0 auto; text-align: center;
-}
-.cta-h2 {
-  font-family: 'DM Serif Display', serif;
-  font-size: clamp(36px, 5vw, 64px);
-  line-height: 1.08; letter-spacing: -0.025em;
-  margin-bottom: 20px;
-}
-.cta-h2 em { color: var(--ember); font-style: italic; }
-.cta-p {
-  font-size: 17px; color: var(--caption);
-  line-height: 1.7; font-weight: 300; margin-bottom: 44px;
-}
-
-.cta-card {
-  background: var(--white);
-  border: 1px solid var(--rule);
-  border-radius: 4px;
-  padding: 36px 40px;
-  margin-bottom: 36px;
-  position: relative; overflow: hidden;
-}
-.cta-card::before {
-  content: '';
-  position: absolute; top: 0; left: 0; right: 0; height: 3px;
-  background: linear-gradient(90deg, var(--ember), #FF8C5A);
-}
-.cta-card-title {
-  font-size: 13px; font-weight: 700; letter-spacing: 0.08em;
-  text-transform: uppercase; color: var(--ember);
-  margin-bottom: 8px;
-}
-.cta-card-body {
-  font-size: 16px; font-weight: 500; color: var(--ink);
-}
-
-.email-link {
-  display: inline-block;
-  font-family: 'DM Serif Display', serif;
-  font-size: clamp(22px, 3vw, 34px);
-  color: var(--ink); text-decoration: none;
-  border-bottom: 3px solid var(--ember);
-  padding-bottom: 4px;
-  transition: color 0.2s, border-color 0.2s;
-  letter-spacing: -0.01em;
-}
-.email-link:hover { color: var(--ember); }
-.cta-note { margin-top: 16px; font-size: 13px; color: var(--ghost); }
-
-/* ─── FOOTER ─── */
-footer {
-  background: var(--ink);
-  padding: 28px 52px;
-  display: flex; justify-content: space-between; align-items: center;
-  border-top: 1px solid rgba(255,255,255,0.06);
-}
-.foot-l { font-size: 13px; color: rgba(255,255,255,0.3); font-weight: 400; }
-.foot-r { font-size: 13px; color: rgba(255,255,255,0.18); }
-.foot-ember { color: var(--ember); }
-
-/* ─── RESPONSIVE ─── */
-@media(max-width:900px){
-  nav { padding: 0 24px; }
-  .nav-links .nav-link { display: none; }
-  .hero { padding: 120px 24px 80px; min-height: auto; }
-  .scroll-hint { display: none; }
-  .ribbon { padding: 12px 24px; }
-  .stats { padding: 40px 24px; }
-  .stats-grid { grid-template-columns: repeat(2,1fr); gap: 28px; }
-  .stat { padding: 0; border-right: none; }
-  .sec { padding: 64px 24px; }
-  .services-row { grid-template-columns: 1fr; }
-  .svc { border-right: none; border-bottom: 1px solid var(--rule); }
-  .svc:last-child { border-bottom: none; }
-  .sample-cols { grid-template-columns: 1fr; }
-  .col-b { border-right: none; border-bottom: 1px solid var(--rule); }
-  .proc-grid { grid-template-columns: 1fr; gap: 32px; }
-  .about-grid { grid-template-columns: 1fr; gap: 40px; }
-  .cta-card { padding: 28px 24px; }
-  footer { flex-direction: column; gap: 8px; padding: 24px; text-align: center; }
-}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
-<!-- NAV -->
 <nav>
-  <a href="#" class="nav-logo">Yassin<span>.</span>Tlidi</a>
-  <div class="nav-links">
-    <a href="#work" class="nav-link">Work</a>
-    <a href="#process" class="nav-link">Process</a>
-    <a href="#contact" class="nav-link">Contact</a>
-    <a href="#contact" class="nav-cta">Free rewrite →</a>
+  <div class="logo">Yassin Tlidi<span>.</span></div>
+  <div class="nav-r">
+    <a href="#work">Work</a>
+    <a href="#process">Process</a>
+    <a href="mailto:tlidi.copy@gmail.com" class="nav-cta">Get Free Rewrite</a>
   </div>
 </nav>
 
-<!-- HERO -->
 <section class="hero">
-  <div class="hero-inner">
-    <div class="hero-badge">
-      <span class="badge-dot"></span>
-      <span class="badge-text">E-commerce Copywriter · Available now</span>
+  <div class="hero-grid">
+    <div class="hero-left">
+      <div class="eyebrow">Men's Supplement Copywriter · Available Now</div>
+      <h1>Your product page<br>is losing sales<br><em>right now.</em></h1>
+      <p class="hero-p">Most supplement brands spend thousands on ads — then send that traffic to a product page that lists ingredients instead of speaking to the man reading it. I fix that. One rewrite at a time.</p>
+      <div class="hero-btns">
+        <a href="mailto:tlidi.copy@gmail.com" class="btn-g">Get Your Free Rewrite →</a>
+        <a href="#work" class="btn-t">See the work ↓</a>
+      </div>
     </div>
-
-    <h1 class="hero-h1">
-      Your product<br>
-      deserves copy<br>
-      that <span class="em">actually sells.</span>
-    </h1>
-
-    <p class="hero-p">
-      I write product pages, landing pages, and email sequences for DTC brands — built around what your customer is actually thinking, not what sounds good on paper.
-    </p>
-
-    <div class="hero-btns">
-      <a href="#work" class="btn-fire">See the before &amp; after ↓</a>
-      <a href="#contact" class="btn-outline">Get your first rewrite free →</a>
+    <div class="hero-right">
+      <div class="hero-card">
+        <div class="hc-top">
+          <div class="hc-dot"></div>
+          <div class="hc-brand">Transparent Labs Creatine HMB</div>
+          <div class="hc-type">Product Page Rewrite</div>
+        </div>
+        <div class="hc-body">
+          <div class="hc-label o">✕ Before</div>
+          <div class="hc-text orig">Build muscle mass. Improve athletic performance. Enhance recovery. Support body composition.</div>
+          <div class="hc-label n">✓ After</div>
+          <div class="hc-text new">
+            Training every day to hold onto the muscle you've built over decades — then one morning you realize your strength has been quietly going backwards for years.<br><br>
+            Transparent Labs Creatine HMB is built for men in their 40s and 50s who watch their muscles fade every month despite never missing a session — and won't settle for that loss anymore.<br><br>
+            <b>Creatine Monohydrate 5000mg</b> — so you can lift more and last longer in every set.<b>HMB 1500mg</b> — so you recover faster with no muscle breakdown.<b>BioPerine 5mg</b> — so your body absorbs everything and every ingredient actually works.<br><br>
+            More strength. Less breakdown. The physique that keeps up with the work you put in.
+          </div>
+        </div>
+        <div class="hc-footer">
+          <div class="hc-badge">✓ Men's Supplements</div>
+          <div class="hc-more">+4 more rewrites below ↓</div>
+        </div>
+      </div>
     </div>
   </div>
-
-  <div class="scroll-hint">
-    <span class="scroll-line"></span>
-    <span>Scroll to see the work</span>
+  <div class="stats">
+    <div class="stat">
+      <div class="sn">5<sup>+</sup></div>
+      <div class="sl">Supplement rewrites</div>
+    </div>
+    <div class="stat">
+      <div class="sn">48<sup>h</sup></div>
+      <div class="sl">Average turnaround</div>
+    </div>
+    <div class="stat">
+      <div class="sn">1</div>
+      <div class="sl">Free rewrite to start</div>
+    </div>
+    <div class="stat">
+      <div class="sn">0<sup>%</sup></div>
+      <div class="sl">Generic copy. Ever.</div>
+    </div>
   </div>
 </section>
 
-<!-- RIBBON -->
-<div class="ribbon">
-  <p><strong>Limited offer:</strong> Send me your worst-performing product page — I'll rewrite it for free. <a href="mailto:tlidi.copy@gmail.com">Claim it here →</a></p>
+<div class="niche-wrap">
+  <div class="niche">
+    <div>
+      <h2 class="nh2">One niche.<br><em>Total depth.</em></h2>
+      <p class="np">Most copywriters write for everyone — skincare, software, furniture. I write exclusively for men's health and supplement brands.<br><br>That means I already know your customer's language before I write a single word. I know the 2pm crash. The plateaued lifts. The mirror that doesn't reflect the work he's putting in. I know what makes him stop scrolling and what makes him buy.<br><br>That depth is what separates copy that converts from copy that gets ignored.</p>
+    </div>
+    <div class="pills">
+      <div class="pill">
+        Protein &amp; Recovery
+        <span class="pill-sub">Whey, casein, amino acids</span>
+      </div>
+      <div class="pill">
+        Pre-Workout &amp; Energy
+        <span class="pill-sub">Stimulants, focus, pump</span>
+      </div>
+      <div class="pill">
+        Creatine &amp; Performance
+        <span class="pill-sub">Strength, power, endurance</span>
+      </div>
+      <div class="pill">
+        Hydration &amp; Electrolytes
+        <span class="pill-sub">Sodium, potassium, magnesium</span>
+      </div>
+      <div class="pill">
+        Sleep &amp; Recovery
+        <span class="pill-sub">Deep sleep, nervous system, muscle repair</span>
+      </div>
+    </div>
+  </div>
 </div>
 
-<!-- STATS -->
-<div class="stats">
-  <div class="stats-grid">
-    <div class="stat">
-      <div class="stat-n">22<sup>+</sup></div>
-      <div class="stat-l">Product rewrites done</div>
+<section class="work" id="work">
+  <div class="sec-label">Before &amp; After</div>
+  <h2 class="sec-h">Don't take my word<br>for it. Read the work.</h2>
+  <p class="sec-s">Five supplement brands. Five rewrites. Every one started with real customer research — not a template, not AI, not guesswork.</p>
+
+  <div class="acc">
+
+    <div class="acc-item" id="a1">
+      <div class="acc-head" onclick="tog('a1')">
+        <div class="acc-left">
+          <div class="acc-dot"></div>
+          <div>
+            <div class="acc-title">Legion Whey+ Protein Powder</div>
+            <div class="acc-sub">Product Description Rewrite</div>
+          </div>
+        </div>
+        <div class="acc-tog">View rewrite <span class="tog-s">+</span></div>
+      </div>
+      <div class="acc-body">
+        <div class="cmp">
+          <div class="cb o"><div class="cb-l lo">✕ Original</div><div class="cb-t">Whey protein isolate with 22g protein per serving. Clean ingredients, great taste. Third-party tested.</div></div>
+          <div class="cb n"><div class="cb-l lg">✓ Rewrite</div><div class="cb-t">Every protein powder promises good taste — then you open the shaker and chemicals coat your tongue on the first sip.<br><br>Legion Whey+ is built for people who are done choking down expensive powder that tastes like chemicals — and won't settle for brands that sacrifice taste to hit their numbers.<br><br><b>22g protein + 12 essential amino acids + 5.6g BCAAs</b> — so you build a strong physique and recover faster without your body breaking down muscle for fuel.<b>No sugar, no artificial sweeteners, no junk</b> — enjoy every scoop with no bloating, no discomfort, no regret.<b>Third-party tested, certified by Labdoor</b> — so you build with peace of mind knowing exactly what's in every scoop.<br><br>A strong body. Good taste. Every day.</div></div>
+        </div>
+      </div>
     </div>
-    <div class="stat">
-      <div class="stat-n">5</div>
-      <div class="stat-l">Industries covered</div>
+
+    <div class="acc-item" id="a2">
+      <div class="acc-head" onclick="tog('a2')">
+        <div class="acc-left">
+          <div class="acc-dot"></div>
+          <div>
+            <div class="acc-title">LMNT Zero-Sugar Electrolytes</div>
+            <div class="acc-sub">Product Description Rewrite</div>
+          </div>
+        </div>
+        <div class="acc-tog">View rewrite <span class="tog-s">+</span></div>
+      </div>
+      <div class="acc-body">
+        <div class="cmp">
+          <div class="cb o"><div class="cb-l lo">✕ Original</div><div class="cb-t">LMNT is a tasty electrolyte drink mix with everything you need and nothing you don't. No sugar, no coloring, no artificial ingredients.</div></div>
+          <div class="cb n"><div class="cb-l lg">✓ Rewrite</div><div class="cb-t">Tried supplements, energy drinks, coffee expecting stable energy — then after a hard session you can't even walk from fatigue.<br><br>LMNT Zero-Sugar Electrolytes is built for athletes who can't walk properly after a hard session — and won't settle for sugary drinks that promise energy then leave them drained.<br><br><b>Sodium 1000mg</b> — so you maintain clarity, energy, and muscle function with no headaches, cramps, or brain fog.<b>Potassium 200mg</b> — so your muscles don't cramp and recover properly after every session.<b>Magnesium 60mg</b> — so you sleep deeply and your muscles truly relax.<br><br>Good energy. No crash. Better recovery.</div></div>
+        </div>
+      </div>
     </div>
-    <div class="stat">
-      <div class="stat-n">48<sup>h</sup></div>
-      <div class="stat-l">Average turnaround</div>
+
+    <div class="acc-item" id="a3">
+      <div class="acc-head" onclick="tog('a3')">
+        <div class="acc-left">
+          <div class="acc-dot"></div>
+          <div>
+            <div class="acc-title">Transparent Labs Creatine HMB</div>
+            <div class="acc-sub">Product Description Rewrite</div>
+          </div>
+        </div>
+        <div class="acc-tog">View rewrite <span class="tog-s">+</span></div>
+      </div>
+      <div class="acc-body">
+        <div class="cmp">
+          <div class="cb o"><div class="cb-l lo">✕ Original</div><div class="cb-t">Build muscle mass. Improve athletic performance. Enhance recovery. Support body composition.</div></div>
+          <div class="cb n"><div class="cb-l lg">✓ Rewrite</div><div class="cb-t">Training every day to hold onto the muscle you've built over decades — then one morning you realize your strength has been quietly going backwards for years.<br><br>Transparent Labs Creatine HMB is built for men in their 40s and 50s who watch their muscles fade every month despite never missing a session — and won't settle for that loss anymore.<br><br><b>Creatine Monohydrate 5000mg</b> — so you can lift more and last longer in every set.<b>HMB 1500mg</b> — so you recover faster after every workout with no muscle breakdown.<b>Vitamin D3</b> — so you maintain the physique you've always worked for with stronger bones.<b>BioPerine 5mg</b> — so your body absorbs everything faster and every ingredient actually works.<br><br>More strength. Less breakdown. The physique that keeps up with the work you put in.</div></div>
+        </div>
+      </div>
     </div>
-    <div class="stat">
-      <div class="stat-n">1</div>
-      <div class="stat-l">Free rewrite to start</div>
+
+    <div class="acc-item" id="a4">
+      <div class="acc-head" onclick="tog('a4')">
+        <div class="acc-left">
+          <div class="acc-dot"></div>
+          <div>
+            <div class="acc-title">Legion Pulse Pre-Workout</div>
+            <div class="acc-sub">Product Description Rewrite</div>
+          </div>
+        </div>
+        <div class="acc-tog">View rewrite <span class="tog-s">+</span></div>
+      </div>
+      <div class="acc-body">
+        <div class="cmp">
+          <div class="cb o"><div class="cb-l lo">✕ Original</div><div class="cb-t">Legion Pulse is a pre-workout supplement with clinically effective doses of scientifically validated ingredients.</div></div>
+          <div class="cb n"><div class="cb-l lg">✓ Rewrite</div><div class="cb-t">You drank a pre-workout, felt energized in the first hours — then the crash hits just after the workout while a full day of work, family, and meetings is still waiting for you.<br><br>Legion Pulse Pre-Workout is built for men who want energy that lasts all day — not just during the workout — and won't settle for crashes that ruin the rest of the day.<br><br><b>Caffeine 350mg + L-Theanine 350mg</b> — so you train harder and perform your best for the rest of the day with no crash.<b>Citrulline Malate 8g</b> — so you have maximum pump and leave every session feeling stronger, not drained.<b>Alpha-GPC 300mg</b> — so you stay locked in mentally from your first rep to your last.<br><br>Clear mind. Better performance. All day.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="acc-item" id="a5">
+      <div class="acc-head" onclick="tog('a5')">
+        <div class="acc-left">
+          <div class="acc-dot"></div>
+          <div>
+            <div class="acc-title">Legion Lunar Sleep Aid</div>
+            <div class="acc-sub">Product Description Rewrite</div>
+          </div>
+        </div>
+        <div class="acc-tog">View rewrite <span class="tog-s">+</span></div>
+      </div>
+      <div class="acc-body">
+        <div class="cmp">
+          <div class="cb o"><div class="cb-l lo">✕ Original</div><div class="cb-t">Legion Lunar is a natural sleep aid that helps you fall asleep faster, stay asleep longer, and wake up feeling refreshed.</div></div>
+          <div class="cb n"><div class="cb-l lg">✓ Rewrite</div><div class="cb-t">You finished a hard session, went to bed expecting to sleep the moment your head hit the pillow — hours later, wrecked body, mind running at full speed.<br><br>Legion Lunar Sleep Aid is built for men who train hard and still can't sleep — and won't settle for waking up tired after 8 hours of sleep.<br><br><b>Glycine 3000mg</b> — so you finally fall asleep faster and wake up ready to hit another day with full energy.<b>Melatonin 500mcg</b> — so your mind becomes your ally every night with no grogginess in the morning.<b>L-Theanine 400mg</b> — so you sleep the moment your head hits the pillow, no more racing thoughts.<b>GABA 100mg</b> — so your nervous system finally switches off and your body recovers the way it should.<br><br>Train hard. Sleep fast. Every night.</div></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="proc-w" id="process">
+  <div class="proc">
+    <div class="sec-label">How It Works</div>
+    <h2 class="sec-h">Research first.<br>Writing second. Always.</h2>
+    <p class="sec-s">The copy that converts isn't the copy that sounds clever — it's the copy that makes your customer feel understood before you've asked them for anything.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-icon" style="width:auto;height:auto;padding:6px 12px;border-radius:6px;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);background:var(--gold-a);border:1px solid rgba(201,169,110,.2);display:inline-flex;margin-bottom:20px;">Research</div>
+        <div class="step-n">Step 01</div>
+        <div class="step-t">I study your customer</div>
+        <div class="step-d">Before writing a single word, I read real reviews, Reddit threads, and competitor pages to find the exact language your customers use to describe their pain.</div>
+      </div>
+      <div class="step">
+        <div class="step-icon" style="width:auto;height:auto;padding:6px 12px;border-radius:6px;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);background:var(--gold-a);border:1px solid rgba(201,169,110,.2);display:inline-flex;margin-bottom:20px;">Pain Point</div>
+        <div class="step-n">Step 02</div>
+        <div class="step-t">I find the strongest pain</div>
+        <div class="step-d">Not all pain is equal. I identify the specific moment that makes your customer finally decide to act — and lead with that, not a feature list.</div>
+      </div>
+      <div class="step">
+        <div class="step-icon" style="width:auto;height:auto;padding:6px 12px;border-radius:6px;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);background:var(--gold-a);border:1px solid rgba(201,169,110,.2);display:inline-flex;margin-bottom:20px;">Conversion</div>
+        <div class="step-n">Step 03</div>
+        <div class="step-t">I write copy that converts</div>
+        <div class="step-d">Every line earns its place. Specific, persuasive copy built around your customer's real objections and desires — not what sounds good in a meeting.</div>
+      </div>
     </div>
   </div>
 </div>
 
-<!-- SERVICES -->
-<section class="sec services-bg">
-  <div class="sec-inner">
-    <div class="eyebrow">What I write</div>
-    <h2 class="sec-h2">Three formats.<br>One goal: more sales.</h2>
-    <p class="sec-sub">Every format starts with the same process — research your customer, find the real pain, write copy that speaks to it directly.</p>
-    <div class="services-row">
-      <div class="svc">
-        <div class="svc-icon">📄</div>
-        <h3 class="svc-name">Product Pages</h3>
-        <p class="svc-desc">Rewrites built around your customer's strongest pain — not a feature list they'll scroll past.</p>
-      </div>
-      <div class="svc">
-        <div class="svc-icon">🎯</div>
-        <h3 class="svc-name">Landing Pages</h3>
-        <p class="svc-desc">Pages that walk a skeptical visitor step by step toward clicking the button.</p>
-      </div>
-      <div class="svc">
-        <div class="svc-icon">📧</div>
-        <h3 class="svc-name">Email Sequences</h3>
-        <p class="svc-desc">Welcome flows, abandoned cart, post-purchase — the emails that turn one-time buyers into loyal customers.</p>
-      </div>
-    </div>
-  </div>
+<section class="cta" id="contact">
+  <div class="cta-pill">Zero risk · Zero invoice · Zero commitment</div>
+  <h2>Send me your<br>weakest page.<br><em>I'll fix it free.</em></h2>
+  <p>If the rewrite doesn't make your product page noticeably stronger — you owe me nothing. No invoice. No pitch. Just send the page and see what I do with it.</p>
+  <a href="mailto:tlidi.copy@gmail.com" class="btn-g">Send Your Page → tlidi.copy@gmail.com</a>
 </section>
 
-<!-- PORTFOLIO -->
-<section class="sec port-bg" id="work">
-  <div class="sec-inner">
-    <div class="eyebrow">Before &amp; After</div>
-    <h2 class="sec-h2">The writing<br>speaks for itself.</h2>
-    <p class="sec-sub">Real brand pages. Real rewrites. Every one started with customer research — not a template.</p>
-
-    <!-- 1 -->
-    <div class="sample">
-      <div class="sample-head">
-        <span class="s-brand">Beardbrand — Norse Winter Beard Oil</span>
-        <span class="s-pill">Product Page</span>
-      </div>
-      <div class="sample-cols">
-        <div class="col-b">
-          <div class="col-label label-b">Original</div>
-          <p class="txt-b">Norse Winter Beard Oil smells like December in Scandinavia — ancient evergreen forests and sacred resins burning in snow-covered wooden halls. Daily use helps prevent beard itch, soothe dry skin, and stop beard dandruff, leaving your beard healthy, soft, and smelling awesome.</p>
-        </div>
-        <div class="col-a">
-          <div class="col-label label-a">Rewrite</div>
-          <div class="txt-a">
-            <p>Most beard oils feel good on day one. Then you touch your beard on day two — and it's still rough.</p>
-            <p>The Norse Winter Beard Oil is built for men with dry, rough beards — who won't settle for oils that quit on them after one day.</p>
-            <p>A bold, distinctive scent noticed only when someone gets near — leaving a lasting impression without overwhelming the room.</p>
-            <p>Gives your beard real texture and hold — so people see a well-groomed, intentional beard, not a dry, shapeless mess.</p>
-            <p>One use. No more roughness, no more dryness — just a beard that finally looks and feels the way it should.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- 2 -->
-    <div class="sample">
-      <div class="sample-head">
-        <span class="s-brand">HexClad — 7-Qt Hybrid Deep Sauté Pan</span>
-        <span class="s-pill">Product Page</span>
-      </div>
-      <div class="sample-cols">
-        <div class="col-b">
-          <div class="col-label label-b">Original</div>
-          <p class="txt-b">Our 7QT Hybrid Deep Sauté Pan is one of our most versatile pans yet featuring a large surface area and tall straight sides. Free From Forever Chemicals: TerraBond™ ceramic nonstick, PFAS-free.</p>
-        </div>
-        <div class="col-a">
-          <div class="col-label label-a">Rewrite</div>
-          <div class="txt-a">
-            <p>You bought a new pan expecting it would stay with you for years. Then after three months the food starts sticking, the coating peels — and you're back to buying another one.</p>
-            <p>The HexClad 7-Qt Hybrid Pan is built for people who are done with cheap pans that fail in three months — and won't settle for it anymore.</p>
-            <p>Hybrid technology — sears like stainless steel, releases like nonstick, cleans in seconds. One pan that replaces three.</p>
-            <p>PFAS-free TerraBond coating — so every meal is free from the chemicals hiding in most nonstick pans.</p>
-            <p>Perfect sear. Nothing stuck. A healthy meal — every time.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- 3 -->
-    <div class="sample">
-      <div class="sample-head">
-        <span class="s-brand">AG1 — Next Gen Greens Powder</span>
-        <span class="s-pill">Product Page</span>
-      </div>
-      <div class="sample-cols">
-        <div class="col-b">
-          <div class="col-label label-b">Original</div>
-          <p class="txt-b">A once-daily drink with 75+ vitamins, minerals, probiotics, and nutrients. Formulated to help you feel your best during any activity.</p>
-        </div>
-        <div class="col-a">
-          <div class="col-label label-a">Rewrite</div>
-          <div class="txt-a">
-            <p>It's 2pm, you're sitting at your desk — and your energy betrays you exactly when you need it most.</p>
-            <p>AG1 is built for people who hit that 2pm wall every single day — and won't accept it anymore.</p>
-            <p>One scoop every morning — no more wasting time juggling multiple supplements just to feel human.</p>
-            <p>Sustained energy that carries you past the afternoon wall — so you actually finish your day productive, not running on empty.</p>
-            <p>One scoop in the morning. No crash. No heaviness. Just the energy to get things done.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- 4 -->
-    <div class="sample">
-      <div class="sample-head">
-        <span class="s-brand">MVMT — Classic II Ceramic Watch</span>
-        <span class="s-pill">Product Page</span>
-      </div>
-      <div class="sample-cols">
-        <div class="col-b">
-          <div class="col-label label-b">Original</div>
-          <p class="txt-b">Classic styling meets modern materials. A bold look built to last.</p>
-        </div>
-        <div class="col-a">
-          <div class="col-label label-a">Rewrite</div>
-          <div class="txt-a">
-            <p>You bought a watch that looked luxurious in photos — stylish, clean, the kind you'd see on someone you admire. Then you put it on and it felt cheap. Not the impression you were going for.</p>
-            <p>The MVMT Classic II Ceramic is built for men who want to wear something that looks and feels expensive — without spending everything on a luxury brand.</p>
-            <p>Advanced ceramic — so your watch still looks brand new six months later. No scratches, no worn edges.</p>
-            <p>Bold 44mm gloss black design — so people assume it costs three times what you paid.</p>
-            <p>Luxurious. Stylish. Ready for anything.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- 5 -->
-    <div class="sample">
-      <div class="sample-head">
-        <span class="s-brand">Casper — Original Pillow</span>
-        <span class="s-pill">Product Page</span>
-      </div>
-      <div class="sample-cols">
-        <div class="col-b">
-          <div class="col-label label-b">Original</div>
-          <p class="txt-b">Our Essential collection takes it back to basics and does it well. Adjustable drawcord waist. Side pockets to store your stuff.</p>
-        </div>
-        <div class="col-a">
-          <div class="col-label label-a">Rewrite</div>
-          <div class="txt-a">
-            <p>Most pillows feel soft on night one. Then comes the neck pain — that sharp stiffness the moment you lift your head in the morning.</p>
-            <p>The Casper Pillow is built for side sleepers who wake up every morning with that sharp stiffness — and won't accept it anymore.</p>
-            <p>Holds its shape through the night — so your neck stays supported all night, not just the first hour.</p>
-            <p>Breathable cotton fill — so you stop waking up at 2am flipping to the cool side.</p>
-            <p>Lift your head in the morning. No stiffness. Just rest.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- PROCESS -->
-<section class="sec" id="process">
-  <div class="sec-inner">
-    <div class="eyebrow">How it works</div>
-    <h2 class="sec-h2">Research first.<br>Writing second. Always.</h2>
-    <p class="sec-sub">The copy that converts isn't the copy that sounds clever — it's the copy that makes your customer feel understood before you've asked them for anything.</p>
-    <div class="proc-grid">
-      <div class="proc-item">
-        <div class="proc-n">1</div>
-        <div>
-          <h3 class="proc-title">I study your customer</h3>
-          <p class="proc-desc">Before writing a single word, I read real reviews, Reddit threads, and competitor pages to find the language your customers use about their problem.</p>
-        </div>
-      </div>
-      <div class="proc-item">
-        <div class="proc-n">2</div>
-        <div>
-          <h3 class="proc-title">I find the strongest pain</h3>
-          <p class="proc-desc">Not all pain is equal. I identify the specific moment that makes your customer finally decide to act — and lead with that, not a feature list.</p>
-        </div>
-      </div>
-      <div class="proc-item">
-        <div class="proc-n">3</div>
-        <div>
-          <h3 class="proc-title">I write copy that converts</h3>
-          <p class="proc-desc">Every line earns its place. No filler, no generic claims — specific, persuasive copy built around your customer's real objections and desires.</p>
-        </div>
-      </div>
-      <div class="proc-item">
-        <div class="proc-n">4</div>
-        <div>
-          <h3 class="proc-title">You get results, not just words</h3>
-          <p class="proc-desc">I use AI as a drafting tool and apply real judgment on top. Because generic doesn't sell — and your customers can tell the difference.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section class="sec about-bg">
-  <div class="sec-inner">
-    <div class="about-grid">
-      <div>
-        <div class="eyebrow" style="color:var(--ember)">About</div>
-        <h2 class="about-h2">Copy that sounds like <em>your customer,</em> not like your brand.</h2>
-        <p class="about-p">Most product copy describes the product. The copy that actually sells describes the customer — their problem, their hesitation, their reason to finally act.</p>
-        <p class="about-p">I'm Yassin, an e-commerce copywriter focused on direct-response copy for DTC brands. Every piece starts with real research — because the best copy uses your customer's exact words back at them.</p>
-      </div>
-      <ul class="about-list">
-        <li><span class="arrow">→</span><span>Research-first: I read your reviews before writing anything</span></li>
-        <li><span class="arrow">→</span><span>Direct-response focused: copy written to drive action, not just sound nice</span></li>
-        <li><span class="arrow">→</span><span>E-commerce specialized: product pages, landing pages, email flows</span></li>
-        <li><span class="arrow">→</span><span>Fast delivery: most projects turned around within 48 hours</span></li>
-        <li><span class="arrow">→</span><span>Zero risk to start: first rewrite completely free, no commitment</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- CTA -->
-<section class="sec cta-bg" id="contact">
-  <div class="sec-inner">
-    <div class="cta-box">
-      <div class="eyebrow" style="justify-content:center">Let's work together</div>
-      <h2 class="cta-h2">Let's start with<br>one page. <em>Free.</em></h2>
-      <p class="cta-p">Send me your weakest product page and I'll rewrite it at no cost — so you can see exactly what I'd do with your copy before committing to anything.</p>
-      <div class="cta-card">
-        <div class="cta-card-title">The offer</div>
-        <div class="cta-card-body">First rewrite completely free — no invoice, no commitment. Just send your page and see what changes.</div>
-      </div>
-      <a href="mailto:tlidi.copy@gmail.com" class="email-link">tlidi.copy@gmail.com</a>
-      <p class="cta-note">Usually reply within 24 hours.</p>
-    </div>
-  </div>
-</section>
-
-<!-- FOOTER -->
 <footer>
-  <span class="foot-l">© 2026 <span class="foot-ember">Yassin Tlidi</span></span>
-  <span class="foot-r">Product Pages · Landing Pages · Email Sequences</span>
+  <div class="fn">Yassin Tlidi<span>.</span></div>
+  <div class="fc">Men's Supplement Copywriter · © 2026</div>
 </footer>
 
+<script>
+function tog(id){
+  const el=document.getElementById(id);
+  const was=el.classList.contains('open');
+  document.querySelectorAll('.acc-item.open').forEach(x=>x.classList.remove('open'));
+  if(!was)el.classList.add('open');
+}
+const io=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting){x.target.style.opacity='1';x.target.style.transform='translateY(0)'}})},{threshold:.07});
+document.querySelectorAll('.acc-item,.step,.pill,.stat').forEach(el=>{
+  el.style.opacity='0';el.style.transform='translateY(14px)';
+  el.style.transition='opacity .45s ease,transform .45s ease';
+  io.observe(el);
+});
+</script>
 </body>
 </html>
