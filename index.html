@@ -27,11 +27,11 @@ html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
 
 /* NAV */
-nav{position:fixed;top:0;left:0;right:0;z-index:200;height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;background:rgba(12,11,9,0.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--b1)}
+nav{position:fixed;top:0;left:0;right:0;z-index:200;height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;background:rgba(12,11,9,0.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--b1)}
 .logo{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:var(--white)}.logo span{color:var(--gold)}
 .nav-r{display:flex;align-items:center;gap:32px}
 .nav-r a{color:var(--muted);text-decoration:none;font-size:13px;font-weight:500;transition:color .2s}.nav-r a:hover{color:var(--white)}
-.nav-cta{color:var(--gold)!important;border:1px solid rgba(201,169,110,.35)!important;padding:8px 18px!important;border-radius:4px!important;font-size:12px!important;font-weight:600!important;letter-spacing:.6px!important;text-transform:uppercase!important;transition:background .2s,border-color .2s!important}
+.nav-cta{color:var(--gold)!important;border:1px solid rgba(201,169,110,.35)!important;padding:8px 18px!important;border-radius:4px!important;font-size:12px!important;font-weight:600!important;letter-spacing:.6px!important;text-transform:uppercase!important;transition:background .2s,border-color .2s!important;white-space:nowrap}
 .nav-cta:hover{background:var(--gold-a)!important;border-color:var(--gold)!important}
 
 /* HERO */
@@ -43,27 +43,30 @@ h1{font-family:'Playfair Display',serif;font-size:clamp(36px,3.8vw,58px);font-we
 h1 em{font-style:italic;color:var(--gold)}
 .hero-p{font-size:15px;color:var(--muted);line-height:1.85;font-weight:300;margin-bottom:36px}
 .hero-p strong{color:var(--text);font-weight:500}
-.hero-btns{display:flex;align-items:center;gap:24px}
-.btn-g{display:inline-flex;align-items:center;gap:7px;background:var(--gold);color:#080808;font-size:12px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:13px 26px;border-radius:4px;text-decoration:none;transition:opacity .2s,transform .2s}
+.hero-btns{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.btn-g{display:inline-flex;align-items:center;gap:7px;background:var(--gold);color:#080808;font-size:12px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:14px 28px;border-radius:4px;text-decoration:none;transition:opacity .2s,transform .2s;white-space:nowrap}
 .btn-g:hover{opacity:.86;transform:translateY(-1px)}
-.btn-t{font-size:13px;color:var(--muted);text-decoration:none;transition:color .2s}.btn-t:hover{color:var(--text)}
+.btn-t{font-size:13px;color:var(--muted);text-decoration:none;transition:color .2s;white-space:nowrap}.btn-t:hover{color:var(--text)}
+
 /* HERO CARD */
 .hero-card{background:var(--card);border:1px solid var(--b1);border-radius:12px;overflow:hidden;box-shadow:0 24px 64px rgba(0,0,0,.5)}
-.hc-top{padding:16px 20px;border-bottom:1px solid var(--b1);display:flex;align-items:center;gap:8px}
-.hc-dot{width:7px;height:7px;border-radius:50%;background:var(--gold);opacity:.7}
+.hc-top{padding:14px 20px;border-bottom:1px solid var(--b1);display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.hc-dot{width:7px;height:7px;border-radius:50%;background:var(--gold);opacity:.7;flex-shrink:0}
 .hc-brand{font-size:12px;font-weight:600;color:var(--white)}
 .hc-type{font-size:11px;color:var(--muted);margin-left:auto}
 .hc-body{padding:18px}
 .hc-label{font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}
 .hc-label.o{color:var(--muted)}.hc-label.n{color:var(--gold)}
-.hc-text{font-size:12px;line-height:1.8;color:var(--text);font-weight:300;padding:14px 16px;border-radius:6px;margin-bottom:10px}
+.hc-text{font-size:12px;line-height:1.85;color:var(--text);font-weight:300;padding:14px 16px;border-radius:6px;margin-bottom:10px}
 .hc-text.orig{background:rgba(255,255,255,.02);border:1px solid var(--b2)}
 .hc-text.new{background:var(--gold-a);border:1px solid rgba(201,169,110,.16)}
-.hc-text b{display:block;color:var(--white);font-size:11px;font-weight:600;margin:6px 0 2px}
+.hc-text b{display:block;color:var(--white);font-size:11px;font-weight:600;margin:8px 0 2px}
 .hc-text b:first-child{margin-top:0}
-.hc-footer{padding:12px 20px;border-top:1px solid var(--b1);display:flex;align-items:center;justify-content:space-between}
+.hc-footer{padding:12px 20px;border-top:1px solid var(--b1);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
 .hc-badge{font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--gold);background:var(--gold-a);border:1px solid rgba(201,169,110,.2);padding:5px 10px;border-radius:100px}
 .hc-more{font-size:11px;color:var(--muted)}
+
+/* STATS */
 .stats{margin-top:64px;padding-top:40px;border-top:1px solid var(--b1);display:grid;grid-template-columns:repeat(4,1fr);gap:0}
 .stat{padding-right:32px;border-right:1px solid var(--b1)}.stat:last-child{border-right:none;padding-right:0;padding-left:32px}.stat:nth-child(2),.stat:nth-child(3){padding-left:32px}
 .sn{font-family:'Playfair Display',serif;font-size:36px;font-weight:900;color:var(--white);line-height:1;letter-spacing:-1px}
@@ -78,7 +81,7 @@ h1 em{font-style:italic;color:var(--gold)}
 .np{font-size:14px;color:var(--muted);line-height:2;font-weight:300}
 .np br{display:block;content:'';margin-bottom:14px}
 .pills{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.pill{display:flex;flex-direction:column;gap:6px;padding:20px 20px;background:var(--card);border:1px solid var(--b1);border-left:2px solid var(--gold);border-radius:8px;font-size:13px;font-weight:600;color:var(--white);letter-spacing:-.1px;transition:border-color .25s,background .25s;line-height:1.3}
+.pill{display:flex;flex-direction:column;gap:6px;padding:20px;background:var(--card);border:1px solid var(--b1);border-left:2px solid var(--gold);border-radius:8px;font-size:13px;font-weight:600;color:var(--white);letter-spacing:-.1px;transition:border-color .25s,background .25s;line-height:1.3}
 .pill:last-child{grid-column:span 2}
 .pill:hover{border-color:rgba(201,169,110,.4);background:var(--card2)}
 .pill-sub{font-size:11px;font-weight:400;color:var(--muted);letter-spacing:.2px}
@@ -88,19 +91,19 @@ h1 em{font-style:italic;color:var(--gold)}
 .sec-label{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
 .sec-label::before{content:'';width:18px;height:1px;background:var(--gold)}
 .sec-h{font-family:'Playfair Display',serif;font-size:clamp(24px,2.8vw,38px);font-weight:900;color:var(--white);line-height:1.12;letter-spacing:-.3px;margin-bottom:10px}
-.sec-s{font-size:14px;color:var(--muted);font-weight:300;max-width:400px;line-height:1.8;margin-bottom:48px}
+.sec-s{font-size:14px;color:var(--muted);font-weight:300;max-width:420px;line-height:1.8;margin-bottom:48px}
 
 /* ACCORDION */
 .acc{border:1px solid var(--b1);border-radius:10px;overflow:hidden}
 .acc-item{border-bottom:1px solid var(--b1);background:var(--card);transition:background .2s}
 .acc-item:last-child{border-bottom:none}
 .acc-item:hover{background:var(--card2)}
-.acc-head{display:flex;justify-content:space-between;align-items:center;padding:20px 26px;cursor:pointer;gap:20px}
-.acc-left{display:flex;align-items:center;gap:12px}
+.acc-head{display:flex;justify-content:space-between;align-items:center;padding:20px 26px;cursor:pointer;gap:16px;-webkit-tap-highlight-color:transparent}
+.acc-left{display:flex;align-items:center;gap:12px;min-width:0}
 .acc-dot{width:7px;height:7px;border-radius:50%;background:var(--gold);opacity:.65;flex-shrink:0}
 .acc-title{font-size:14px;font-weight:600;color:var(--white);letter-spacing:-.1px}
 .acc-sub{font-size:11px;color:var(--muted);margin-top:2px;font-weight:400}
-.acc-tog{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:5px;flex-shrink:0;transition:color .2s}
+.acc-tog{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:5px;flex-shrink:0;transition:color .2s;white-space:nowrap}
 .acc-item:hover .acc-tog{color:var(--gold)}
 .tog-s{font-size:18px;line-height:1;color:var(--subtle);transition:transform .3s,color .2s;display:inline-block}
 .acc-item.open .tog-s{transform:rotate(45deg);color:var(--gold)}
@@ -136,9 +139,7 @@ h1 em{font-style:italic;color:var(--gold)}
 .step-n{font-family:'Playfair Display',serif;font-size:13px;font-weight:600;color:var(--gold);letter-spacing:2px;text-transform:uppercase;margin-bottom:20px;opacity:.7}
 .step-t{font-size:15px;font-weight:600;color:var(--white);margin-bottom:10px;letter-spacing:-.2px;line-height:1.3}
 .step-d{font-size:13px;color:var(--muted);line-height:1.85;font-weight:300}
-.step-icon{width:36px;height:36px;border:1px solid rgba(201,169,110,.2);border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;background:var(--gold-a);transition:border-color .3s}
-.step:hover .step-icon{border-color:rgba(201,169,110,.4)}
-.step-icon svg{width:16px;height:16px;color:var(--gold)}
+.step-badge{width:auto;height:auto;padding:6px 12px;border-radius:6px;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);background:var(--gold-a);border:1px solid rgba(201,169,110,.2);display:inline-flex;margin-bottom:20px}
 
 /* CTA */
 .cta{max-width:var(--max);margin:0 auto;padding:112px 48px;text-align:center}
@@ -152,79 +153,123 @@ footer{border-top:1px solid var(--b1);padding:26px 48px;display:flex;justify-con
 .fn{font-family:'Playfair Display',serif;font-size:14px;font-weight:700;color:var(--muted)}.fn span{color:var(--gold)}
 .fc{font-size:12px;color:var(--subtle)}
 
-/* RESPONSIVE */
+/* ===================== MOBILE ===================== */
 @media(max-width:1024px){
-  .hero{padding:130px 36px 80px}
+  nav{padding:0 28px}
+  .hero{padding:120px 28px 80px}
   .hero-grid{gap:40px}
-  h1{font-size:clamp(36px,4.5vw,56px)}
-  .niche{padding:72px 36px;gap:48px}
-  .work{padding:80px 36px}
-  .proc{padding:80px 36px}
-  .cta{padding:96px 36px}
-  footer{padding:24px 36px}
-  nav{padding:0 36px}
+  .niche{padding:72px 28px;gap:48px}
+  .work{padding:80px 28px}
+  .proc{padding:80px 28px}
+  .cta{padding:96px 28px}
+  footer{padding:24px 28px}
+  .brands-w{padding:40px 28px}
 }
 
-@media(max-width:780px){
-  /* NAV */
-  nav{padding:0 20px}
+@media(max-width:768px){
+  /* NAV — clean mobile bar */
+  nav{padding:0 20px;height:56px}
   .nav-r a:not(.nav-cta){display:none}
+  .nav-cta{padding:7px 14px!important;font-size:11px!important}
+  .logo{font-size:16px}
 
   /* HERO */
-  .hero{padding:96px 20px 64px}
-  .hero-grid{grid-template-columns:1fr;gap:36px}
-  h1{font-size:clamp(34px,8vw,48px);letter-spacing:-.4px}
-  .hero-p{font-size:15px}
-  .hero-btns{flex-direction:column;align-items:flex-start;gap:16px}
-  .btn-g{width:100%;justify-content:center;padding:15px 24px}
+  .hero{padding:90px 20px 56px}
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  h1{font-size:clamp(32px,9vw,44px);letter-spacing:-.3px;margin-bottom:18px}
+  .eyebrow{font-size:10px;margin-bottom:24px}
+  .hero-p{font-size:14px;margin-bottom:28px}
+  .hero-btns{flex-direction:column;align-items:stretch;gap:12px}
+  .btn-g{justify-content:center;padding:15px 20px;font-size:12px}
+  .btn-t{text-align:center;padding:8px 0;font-size:13px}
 
-  /* HERO CARD */
-  .hero-card{margin:0}
-  .hc-text{font-size:12px}
+  /* HERO CARD — mobile optimised */
+  .hero-card{border-radius:10px}
+  .hc-top{padding:12px 16px}
+  .hc-brand{font-size:11px}
+  .hc-type{font-size:10px}
+  .hc-body{padding:14px}
+  .hc-text{font-size:12px;padding:12px 14px;line-height:1.8}
+  .hc-footer{padding:10px 16px}
 
-  /* STATS */
-  .stats{grid-template-columns:repeat(2,1fr);gap:20px;margin-top:48px;padding-top:32px}
-  .stat{border-right:none!important;padding:0!important}
+  /* STATS — 2x2 grid on mobile */
+  .stats{
+    grid-template-columns:1fr 1fr;
+    gap:0;
+    margin-top:44px;
+    padding-top:32px;
+    border:1px solid var(--b1);
+    border-radius:10px;
+    overflow:hidden
+  }
+  .stat{
+    padding:20px 16px!important;
+    border-right:1px solid var(--b1)!important;
+    border-bottom:1px solid var(--b1)
+  }
+  .stat:nth-child(2){border-right:none!important}
+  .stat:nth-child(3){border-bottom:none}
+  .stat:nth-child(4){border-right:none!important;border-bottom:none}
   .sn{font-size:28px}
+  .sl{font-size:11px}
 
   /* NICHE */
-  .niche{grid-template-columns:1fr;padding:56px 20px;gap:36px}
-  .nh2{font-size:clamp(24px,6vw,34px)}
-  .pills{grid-template-columns:1fr}
+  .niche-wrap{}
+  .niche{grid-template-columns:1fr;padding:56px 20px;gap:32px}
+  .nh2{font-size:clamp(24px,7vw,32px)}
+  .np{font-size:13px;line-height:1.9}
+  .pills{grid-template-columns:1fr;gap:10px}
   .pill:last-child{grid-column:span 1}
+  .pill{padding:16px}
 
   /* WORK */
   .work{padding:56px 20px}
-  .sec-h{font-size:clamp(22px,6vw,32px)}
-  .cmp{grid-template-columns:1fr}
-  .acc-head{padding:16px 18px}
-  .acc-body{padding:0 18px 18px}
+  .sec-h{font-size:clamp(22px,6vw,30px)}
+  .sec-s{font-size:13px;margin-bottom:32px}
+  .acc-head{padding:16px 18px;gap:12px}
+  .acc-body{padding:0 16px 16px}
   .acc-title{font-size:13px}
+  .acc-sub{font-size:10px}
+  .acc-tog{font-size:9px}
+  /* Stack before/after vertically on mobile */
+  .cmp{grid-template-columns:1fr;gap:10px}
+  .cb{padding:16px 18px}
+  .cb-t{font-size:12px;line-height:1.8}
+
+  /* BRANDS */
+  .brands-w{padding:32px 20px}
+  .brands-r{gap:24px}
+  .br{font-size:13px}
 
   /* PROCESS */
   .proc{padding:56px 20px}
   .steps{grid-template-columns:1fr;gap:10px}
-  .step{border-right:none;padding:28px 24px}
+  .step{padding:24px 20px}
+  .step-d{font-size:12px}
 
   /* CTA */
   .cta{padding:72px 20px}
-  .cta h2{font-size:clamp(28px,7vw,42px)}
-  .btn-g{width:100%;justify-content:center;padding:15px 20px;font-size:11px}
+  .cta h2{font-size:clamp(28px,7vw,40px)}
+  .cta p{font-size:14px}
+  .cta .btn-g{width:100%;justify-content:center;padding:15px 16px;font-size:11px;letter-spacing:.5px}
 
   /* FOOTER */
   footer{padding:20px;flex-direction:column;gap:6px;text-align:center}
 }
 
-@media(max-width:420px){
-  h1{font-size:32px}
-  .hero-p{font-size:14px}
+@media(max-width:380px){
+  h1{font-size:30px}
+  .hero-p{font-size:13px}
   .sn{font-size:24px}
-  .nh2{font-size:26px}
+  .nh2{font-size:24px}
   .hc-text{font-size:11px}
-  .step-d{font-size:12px}
+  .step-d{font-size:11px}
+  .acc-title{font-size:12px}
 }
 
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+}
 </style>
 </head>
 <body>
@@ -253,18 +298,17 @@ footer{border-top:1px solid var(--b1);padding:26px 48px;display:flex;justify-con
       <div class="hero-card">
         <div class="hc-top">
           <div class="hc-dot"></div>
-          <div class="hc-brand">Transparent Labs Creatine HMB</div>
+          <div class="hc-brand">eFlow Nutrition — Turkesterone</div>
           <div class="hc-type">Product Page Rewrite</div>
         </div>
         <div class="hc-body">
           <div class="hc-label o">✕ Before</div>
-          <div class="hc-text orig">Build muscle mass. Improve athletic performance. Enhance recovery. Support body composition.</div>
+          <div class="hc-text orig">Promotes lean gains, muscle recovery, and all-around improved performance.</div>
           <div class="hc-label n">✓ After</div>
           <div class="hc-text new">
-            Training every day to hold onto the muscle you've built over decades — then one morning you realize your strength has been quietly going backwards for years.<br><br>
-            Transparent Labs Creatine HMB is built for men in their 40s and 50s who watch their muscles fade every month despite never missing a session — and won't settle for that loss anymore.<br><br>
-            <b>Creatine Monohydrate 5000mg</b> — so you can lift more and last longer in every set.<b>HMB 1500mg</b> — so you recover faster with no muscle breakdown.<b>BioPerine 5mg</b> — so your body absorbs everything and every ingredient actually works.<br><br>
-            More strength. Less breakdown. The physique that keeps up with the work you put in.
+            You've always been the man who trains hard and shows up for his wife with energy to spare. Now you're the one sitting on the edge of the bed, too drained to explain why again.<br><br>
+            Turkesterone is built for men whose training has quietly slipped from hard to halfway — and won't settle for calling that good enough anymore.<br><br>
+            <b>Up off the bed. Back to hard. Back to her man.</b>
           </div>
         </div>
         <div class="hc-footer">
@@ -276,7 +320,7 @@ footer{border-top:1px solid var(--b1);padding:26px 48px;display:flex;justify-con
   </div>
   <div class="stats">
     <div class="stat">
-      <div class="sn">5<sup>+</sup></div>
+      <div class="sn">6<sup>+</sup></div>
       <div class="sl">Supplement rewrites</div>
     </div>
     <div class="stat">
@@ -302,24 +346,24 @@ footer{border-top:1px solid var(--b1);padding:26px 48px;display:flex;justify-con
     </div>
     <div class="pills">
       <div class="pill">
-        Protein &amp; Recovery
-        <span class="pill-sub">Whey, casein, amino acids</span>
+        Testosterone Support
+        <span class="pill-sub">Tongkat Ali, Fadogia, Ashwagandha</span>
       </div>
       <div class="pill">
         Pre-Workout &amp; Energy
         <span class="pill-sub">Stimulants, focus, pump</span>
       </div>
       <div class="pill">
-        Creatine &amp; Performance
-        <span class="pill-sub">Strength, power, endurance</span>
+        Recovery &amp; Performance
+        <span class="pill-sub">Creatine, amino acids, adaptogens</span>
       </div>
       <div class="pill">
-        Hydration &amp; Electrolytes
-        <span class="pill-sub">Sodium, potassium, magnesium</span>
+        Hormone &amp; Vitality
+        <span class="pill-sub">DHT blockers, PCT, estrogen balance</span>
       </div>
       <div class="pill">
-        Sleep &amp; Recovery
-        <span class="pill-sub">Deep sleep, nervous system, muscle repair</span>
+        Whole Food Supplements
+        <span class="pill-sub">Beef organs, colostrum, shilajit</span>
       </div>
     </div>
   </div>
@@ -328,7 +372,7 @@ footer{border-top:1px solid var(--b1);padding:26px 48px;display:flex;justify-con
 <section class="work" id="work">
   <div class="sec-label">Before &amp; After</div>
   <h2 class="sec-h">Don't take my word<br>for it. Read the work.</h2>
-  <p class="sec-s">Five supplement brands. Five rewrites. Every one started with real customer research — not a template, not AI, not guesswork.</p>
+  <p class="sec-s">Six supplement brands. Six different customers. Six completely distinct emotional wounds — and six rewrites built from real research, not templates.</p>
 
   <div class="acc">
 
@@ -337,16 +381,16 @@ footer{border-top:1px solid var(--b1);padding:26px 48px;display:flex;justify-con
         <div class="acc-left">
           <div class="acc-dot"></div>
           <div>
-            <div class="acc-title">Legion Whey+ Protein Powder</div>
-            <div class="acc-sub">Product Description Rewrite</div>
+            <div class="acc-title">eFlow Nutrition — Turkesterone</div>
+            <div class="acc-sub">The man whose training slipped from hard to halfway</div>
           </div>
         </div>
-        <div class="acc-tog">View rewrite <span class="tog-s">+</span></div>
+        <div class="acc-tog">View <span class="tog-s">+</span></div>
       </div>
       <div class="acc-body">
         <div class="cmp">
-          <div class="cb o"><div class="cb-l lo">✕ Original</div><div class="cb-t">Whey protein isolate with 22g protein per serving. Clean ingredients, great taste. Third-party tested.</div></div>
-          <div class="cb n"><div class="cb-l lg">✓ Rewrite</div><div class="cb-t">Every protein powder promises good taste — then you open the shaker and chemicals coat your tongue on the first sip.<br><br>Legion Whey+ is built for people who are done choking down expensive powder that tastes like chemicals — and won't settle for brands that sacrifice taste to hit their numbers.<br><br><b>22g protein + 12 essential amino acids + 5.6g BCAAs</b> — so you build a strong physique and recover faster without your body breaking down muscle for fuel.<b>No sugar, no artificial sweeteners, no junk</b> — enjoy every scoop with no bloating, no discomfort, no regret.<b>Third-party tested, certified by Labdoor</b> — so you build with peace of mind knowing exactly what's in every scoop.<br><br>A strong body. Good taste. Every day.</div></div>
+          <div class="cb o"><div class="cb-l lo">✕ Original</div><div class="cb-t">Promotes lean gains, muscle recovery, and all-around improved performance.</div></div>
+          <div class="cb n"><div class="cb-l lg">✓ Rewrite</div><div class="cb-t">You've always been the man who trains hard and shows up for his wife with energy to spare. Now you're the one sitting on the edge of the bed, too drained to explain why again.<br><br>Turkesterone is built for men whose training has quietly slipped from hard to halfway — and won't settle for calling that good enough anymore.<br><br><b>Turkesterone</b> — so your body stops wasting the work you've already done and starts building from it.<b>Cyclodextrin Complex</b> — so the dosage on the bottle is the dosage your muscles actually get.<b>Anti-catabolic support</b> — so the man you built doesn't disappear just because the motivation did.<br><br>Up off the bed. Back to hard. Back to her man.</div></div>
         </div>
       </div>
     </div>
@@ -356,16 +400,16 @@ footer{border-top:1px solid var(--b1);padding:26px 48px;display:flex;justify-con
         <div class="acc-left">
           <div class="acc-dot"></div>
           <div>
-            <div class="acc-title">LMNT Zero-Sugar Electrolytes</div>
-            <div class="acc-sub">Product Description Rewrite</div>
+            <div class="acc-title">Peak Turkesterone — Tongkat Ali Capsules</div>
+            <div class="acc-sub">The man who wonders if he's just not built like others</div>
           </div>
         </div>
-        <div class="acc-tog">View rewrite <span class="tog-s">+</span></div>
+        <div class="acc-tog">View <span class="tog-s">+</span></div>
       </div>
       <div class="acc-body">
         <div class="cmp">
-          <div class="cb o"><div class="cb-l lo">✕ Original</div><div class="cb-t">LMNT is a tasty electrolyte drink mix with everything you need and nothing you don't. No sugar, no coloring, no artificial ingredients.</div></div>
-          <div class="cb n"><div class="cb-l lg">✓ Rewrite</div><div class="cb-t">Tried supplements, energy drinks, coffee expecting stable energy — then after a hard session you can't even walk from fatigue.<br><br>LMNT Zero-Sugar Electrolytes is built for athletes who can't walk properly after a hard session — and won't settle for sugary drinks that promise energy then leave them drained.<br><br><b>Sodium 1000mg</b> — so you maintain clarity, energy, and muscle function with no headaches, cramps, or brain fog.<b>Potassium 200mg</b> — so your muscles don't cramp and recover properly after every session.<b>Magnesium 60mg</b> — so you sleep deeply and your muscles truly relax.<br><br>Good energy. No crash. Better recovery.</div></div>
+          <div class="cb o"><div class="cb-l lo">✕ Original</div><div class="cb-t">No fluss. Just results.</div></div>
+          <div class="cb n"><div class="cb-l lg">✓ Rewrite</div><div class="cb-t">You tracked your meals and never skipped a session. Now you're starting to wonder if some men are just genetically blessed — and you're not one of them.<br><br>Turkesterone & Tongkat Ali is built for men who started skipping sessions because showing up stopped feeling worth it — and won't settle for wasting months of effort anymore.<br><br><b>Turkesterone</b> — so your body stops wasting the work you've already done and starts building from it.<b>Tongkat Ali</b> — so the testosterone drop that's been quietly stalling you finally gets addressed.<b>Colostrum</b> — so your recovery keeps pace with your effort and nothing gets left behind.<br><br>You were never not built for this. You were just not supported. Now you are.</div></div>
         </div>
       </div>
     </div>
@@ -375,16 +419,16 @@ footer{border-top:1px solid var(--b1);padding:26px 48px;display:flex;justify-con
         <div class="acc-left">
           <div class="acc-dot"></div>
           <div>
-            <div class="acc-title">Transparent Labs Creatine HMB</div>
-            <div class="acc-sub">Product Description Rewrite</div>
+            <div class="acc-title">LGXNDS — PCT + Test</div>
+            <div class="acc-sub">The man who built something real and can't watch it disappear</div>
           </div>
         </div>
-        <div class="acc-tog">View rewrite <span class="tog-s">+</span></div>
+        <div class="acc-tog">View <span class="tog-s">+</span></div>
       </div>
       <div class="acc-body">
         <div class="cmp">
-          <div class="cb o"><div class="cb-l lo">✕ Original</div><div class="cb-t">Build muscle mass. Improve athletic performance. Enhance recovery. Support body composition.</div></div>
-          <div class="cb n"><div class="cb-l lg">✓ Rewrite</div><div class="cb-t">Training every day to hold onto the muscle you've built over decades — then one morning you realize your strength has been quietly going backwards for years.<br><br>Transparent Labs Creatine HMB is built for men in their 40s and 50s who watch their muscles fade every month despite never missing a session — and won't settle for that loss anymore.<br><br><b>Creatine Monohydrate 5000mg</b> — so you can lift more and last longer in every set.<b>HMB 1500mg</b> — so you recover faster after every workout with no muscle breakdown.<b>Vitamin D3</b> — so you maintain the physique you've always worked for with stronger bones.<b>BioPerine 5mg</b> — so your body absorbs everything faster and every ingredient actually works.<br><br>More strength. Less breakdown. The physique that keeps up with the work you put in.</div></div>
+          <div class="cb o"><div class="cb-l lo">✕ Original</div><div class="cb-t">Take control of your testosterone, recovery, and performance with Lgxnds PCT + TEST.</div></div>
+          <div class="cb n"><div class="cb-l lg">✓ Rewrite</div><div class="cb-t">You built the best physical shape of your life. Now the man you finally became is fading faster than you can train to keep him.<br><br>PCT + Test is built for men who earned something real on cycle and can't stand watching it disappear off it — and won't settle for losing the physical version of themselves they finally became.<br><br><b>Fadogia Agrestis & Tongkat Ali</b> — so your natural testosterone restores fast enough to keep the man you've worked hard for.<b>DIM & Brassaiopsis Glomerulata</b> — so the physique you sacrificed for doesn't dissolve in a hormone imbalance you could have controlled.<b>Ashwagandha, Magnesium & Zinc</b> — so your body holds onto what you earned while everything else is trying to take it back.<br><br>You earned every rep of what you became. The hormone crash wants it all returned. PCT + Test makes sure it stays yours.</div></div>
         </div>
       </div>
     </div>
@@ -394,16 +438,16 @@ footer{border-top:1px solid var(--b1);padding:26px 48px;display:flex;justify-con
         <div class="acc-left">
           <div class="acc-dot"></div>
           <div>
-            <div class="acc-title">Legion Pulse Pre-Workout</div>
-            <div class="acc-sub">Product Description Rewrite</div>
+            <div class="acc-title">We Go Home — Project Apex V2</div>
+            <div class="acc-sub">The first responder who's starting to feel replaceable</div>
           </div>
         </div>
-        <div class="acc-tog">View rewrite <span class="tog-s">+</span></div>
+        <div class="acc-tog">View <span class="tog-s">+</span></div>
       </div>
       <div class="acc-body">
         <div class="cmp">
-          <div class="cb o"><div class="cb-l lo">✕ Original</div><div class="cb-t">Legion Pulse is a pre-workout supplement with clinically effective doses of scientifically validated ingredients.</div></div>
-          <div class="cb n"><div class="cb-l lg">✓ Rewrite</div><div class="cb-t">You drank a pre-workout, felt energized in the first hours — then the crash hits just after the workout while a full day of work, family, and meetings is still waiting for you.<br><br>Legion Pulse Pre-Workout is built for men who want energy that lasts all day — not just during the workout — and won't settle for crashes that ruin the rest of the day.<br><br><b>Caffeine 350mg + L-Theanine 350mg</b> — so you train harder and perform your best for the rest of the day with no crash.<b>Citrulline Malate 8g</b> — so you have maximum pump and leave every session feeling stronger, not drained.<b>Alpha-GPC 300mg</b> — so you stay locked in mentally from your first rep to your last.<br><br>Clear mind. Better performance. All day.</div></div>
+          <div class="cb o"><div class="cb-l lo">✕ Original</div><div class="cb-t">Built for people who take their training and performance seriously.</div></div>
+          <div class="cb n"><div class="cb-l lg">✓ Rewrite</div><div class="cb-t">You used to show up to every shift sharp, ready, and ahead of everyone else. After all the sacrifices and shifts, you're starting to feel replaceable.<br><br>Project Apex V2 is built for men who can't bring their sharpest self to the shifts that demand it most — and won't settle for being replaceable anymore.<br><br><b>Fadogia Agrestis</b> — so low testosterone stops being the invisible reason you're leaving your best on the table before the shift even starts.<b>KSM-66 Ashwagandha</b> — so the stress that follows you home from the job stops stealing what your team needs from you.<b>Cordyceps</b> — so the last hour of your shift gets the same man as the first.<br><br>Sharp. Ready. Ahead of everyone else. Every call. Every moment. Irreplaceable.</div></div>
         </div>
       </div>
     </div>
@@ -413,16 +457,35 @@ footer{border-top:1px solid var(--b1);padding:26px 48px;display:flex;justify-con
         <div class="acc-left">
           <div class="acc-dot"></div>
           <div>
-            <div class="acc-title">Legion Lunar Sleep Aid</div>
-            <div class="acc-sub">Product Description Rewrite</div>
+            <div class="acc-title">Lumina — Alpha Evolve Testosterone Support</div>
+            <div class="acc-sub">The husband who stopped being the man she married</div>
           </div>
         </div>
-        <div class="acc-tog">View rewrite <span class="tog-s">+</span></div>
+        <div class="acc-tog">View <span class="tog-s">+</span></div>
       </div>
       <div class="acc-body">
         <div class="cmp">
-          <div class="cb o"><div class="cb-l lo">✕ Original</div><div class="cb-t">Legion Lunar is a natural sleep aid that helps you fall asleep faster, stay asleep longer, and wake up feeling refreshed.</div></div>
-          <div class="cb n"><div class="cb-l lg">✓ Rewrite</div><div class="cb-t">You finished a hard session, went to bed expecting to sleep the moment your head hit the pillow — hours later, wrecked body, mind running at full speed.<br><br>Legion Lunar Sleep Aid is built for men who train hard and still can't sleep — and won't settle for waking up tired after 8 hours of sleep.<br><br><b>Glycine 3000mg</b> — so you finally fall asleep faster and wake up ready to hit another day with full energy.<b>Melatonin 500mcg</b> — so your mind becomes your ally every night with no grogginess in the morning.<b>L-Theanine 400mg</b> — so you sleep the moment your head hits the pillow, no more racing thoughts.<b>GABA 100mg</b> — so your nervous system finally switches off and your body recovers the way it should.<br><br>Train hard. Sleep fast. Every night.</div></div>
+          <div class="cb o"><div class="cb-l lo">✕ Original</div><div class="cb-t">AlphaEvolve — Designed for Balance, Built for Vitality.</div></div>
+          <div class="cb n"><div class="cb-l lg">✓ Rewrite</div><div class="cb-t">You came back home expecting you'd have something to give your wife. But you're no longer the man she married — and she misses him.<br><br>Alpha Evolve is built for men who started making excuses to their wives — and won't settle for being the man their wife has quietly stopped waiting up for.<br><br><b>Tongkat Ali & Fadogia Agrestis</b> — so your masculine energy returns in a way your wife notices before you say a word.<b>KSM-66 Ashwagandha</b> — so you come home with something left to give instead of excuses.<b>Boron, Zinc & Magnesium</b> — so your free testosterone stops being the reason you fade out exactly when she's waiting for you to show up.<br><br>Be the man she misses. Come home with something left to give. Be her husband again.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="acc-item" id="a6">
+      <div class="acc-head" onclick="tog('a6')">
+        <div class="acc-left">
+          <div class="acc-dot"></div>
+          <div>
+            <div class="acc-title">APE Nutrition — Optimised Male</div>
+            <div class="acc-sub">The father who's becoming someone his kids don't recognize</div>
+          </div>
+        </div>
+        <div class="acc-tog">View <span class="tog-s">+</span></div>
+      </div>
+      <div class="acc-body">
+        <div class="cmp">
+          <div class="cb o"><div class="cb-l lo">✕ Original</div><div class="cb-t">Optimised Male was created to provide support for key functions of masculinity.</div></div>
+          <div class="cb n"><div class="cb-l lg">✓ Rewrite</div><div class="cb-t">You're exhausted every day, sleeping terribly — and telling yourself it's just age. But your kids are starting to see a different man than the father you've spent decades being.<br><br>Optimised Male is built for men who can feel everything they've built as a father slipping under the weight of cortisol, poor sleep, and afternoon crashes — and won't settle for that being the version of themselves their kids remember.<br><br><b>Grass-Fed Beef Liver</b> — so your mood breaks free from cortisol and your kids get their father back.<b>Grass-Fed Beef Testicle</b> — so your natural testosterone gets the whole food support synthetic supplements can't replicate.<b>Zinc, B Vitamins & Iron</b> — so your body finally has the micronutrient foundation to sleep deeply and show up energized.<br><br>It's not age. It's cortisol. Give your kids their father back.</div></div>
         </div>
       </div>
     </div>
@@ -437,22 +500,22 @@ footer{border-top:1px solid var(--b1);padding:26px 48px;display:flex;justify-con
     <p class="sec-s">The copy that converts isn't the copy that sounds clever — it's the copy that makes your customer feel understood before you've asked them for anything.</p>
     <div class="steps">
       <div class="step">
-        <div class="step-icon" style="width:auto;height:auto;padding:6px 12px;border-radius:6px;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);background:var(--gold-a);border:1px solid rgba(201,169,110,.2);display:inline-flex;margin-bottom:20px;">Research</div>
+        <div class="step-badge">Research</div>
         <div class="step-n">Step 01</div>
         <div class="step-t">I study your customer</div>
-        <div class="step-d">Before writing a single word, I read real reviews, Reddit threads, and competitor pages to find the exact language your customers use to describe their pain.</div>
+        <div class="step-d">Before writing a single word, I read real reviews, Reddit threads, and your product page to find the exact language your customer uses to describe his pain — not mine, his.</div>
       </div>
       <div class="step">
-        <div class="step-icon" style="width:auto;height:auto;padding:6px 12px;border-radius:6px;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);background:var(--gold-a);border:1px solid rgba(201,169,110,.2);display:inline-flex;margin-bottom:20px;">Pain Point</div>
+        <div class="step-badge">Pain Point</div>
         <div class="step-n">Step 02</div>
-        <div class="step-t">I find the strongest pain</div>
-        <div class="step-d">Not all pain is equal. I identify the specific moment that makes your customer finally decide to act — and lead with that, not a feature list.</div>
+        <div class="step-t">I find the identity wound</div>
+        <div class="step-d">Not all pain is equal. I drill past the surface complaint to the identity-level wound underneath — the thing that makes him stop scrolling, not just nod and move on.</div>
       </div>
       <div class="step">
-        <div class="step-icon" style="width:auto;height:auto;padding:6px 12px;border-radius:6px;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);background:var(--gold-a);border:1px solid rgba(201,169,110,.2);display:inline-flex;margin-bottom:20px;">Conversion</div>
+        <div class="step-badge">Conversion</div>
         <div class="step-n">Step 03</div>
         <div class="step-t">I write copy that converts</div>
-        <div class="step-d">Every line earns its place. Specific, persuasive copy built around your customer's real objections and desires — not what sounds good in a meeting.</div>
+        <div class="step-d">Every line earns its place. Hook, bridge, benefits, close — each one built from the research, not a template. Specific, honest, and impossible to ignore.</div>
       </div>
     </div>
   </div>
